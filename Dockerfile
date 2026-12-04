@@ -1,4 +1,4 @@
-From node :20-alpine
+From node:20-alpine
 WORKDIR /app
 COPY package*.JSON ./
 RUN npm ci --omit=dev
