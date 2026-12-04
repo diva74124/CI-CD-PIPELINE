@@ -1,6 +1,6 @@
 From node:20-alpine
 WORKDIR /app
-COPY package*.JSON ./
+COPY package*.json ./
 RUN npm ci --omit=dev
 COPY . .
 EXPOSE 3000
